@@ -229,11 +229,13 @@ h4 {
 *-----------------------------------------------------------------------------------------------------------------*/
 
 .footer .container {
-    border-top: solid 1.5px var(--secondary-bg);
     padding: 1.5rem;
     line-height: var(--content-lh);
     margin-top: 3rem;
-    font-family: 'Work Sans'
+    font-family: 'Work Sans';
+    border-color: var(--secondary-bg);
+    border-style: solid;
+    border-width: 1.5px 0px 0px 0px;
 }
 
 .footer h3 {
@@ -796,9 +798,10 @@ a {
 }
 
 .big-list li {
-    border: 1.5px solid var(--secondary-bg);
-    background-color: var(--tertiary-bg);
-    border-radius: 4px;
+    border-width: 1.5px 0px 0px 0px;
+    border-style: solid;
+    border-color:var(--secondary-bg);
+    border-radius: 0px;
     transition: .2s ease-out;
 }
 
@@ -893,9 +896,11 @@ a:focus, a:link:focus, a:visited:focus, a[aria-current=true]:focus {
     }
     
     .footer .container:hover {
-        border-top:solid 6px var(--secondary-bg);
+        transform: rotate(-.25deg);
         transition: .2s ease-out;
         background-color:var(--tertiary-bg);
+        border-width: 4px;
+        border-radius:4px;
     }
 
     /*! CONTENT
@@ -990,10 +995,12 @@ a:focus, a:link:focus, a:visited:focus, a[aria-current=true]:focus {
     }
 
     .big-list li:hover {
-        transform: rotate(.5deg) scale(1.07) translate(.5rem);
+        transform: rotate(.5deg) scale(1.02) translate(-.5rem);
         transition: .2s ease-out;
         border:var(--primary-bg) solid 4px;
+        border-radius:4px;
         box-shadow: 0 0 0px 4px var(--secondary-bg);
+        background-color: var(--tertiary-bg);
     }
 
 }
