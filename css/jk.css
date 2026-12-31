@@ -216,8 +216,8 @@ h4 {
 }
 
 .heading p {
-    font-size: var(--content-p);
-    line-height: var(--content-lh);
+    font-size: 1.2rem;
+    line-height: 2rem;
 }
 
 .sun {
