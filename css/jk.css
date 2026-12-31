@@ -752,6 +752,16 @@ nav.breadcrumbs [aria-current="page"] {
 
 .co {
     color:var(--accent);
+    transition:.2s ease;
+    transform:rotate(0deg);
+    display:inline-block;
+}
+
+.heading:hover .co {
+    transform: rotate(1deg) translate(0rem, -.5rem);
+    transition:.2s;
+    text-decoration: wavy;
+    text-decoration-line:underline;
 }
 
 /*! SKIP Links
@@ -1209,6 +1219,13 @@ a:focus, a:link:focus, a:visited:focus, a[aria-current=true]:focus {
         transition: .2s ease-out;
         border:var(--accent) solid 1.5px;
         border-radius:0px;
+    }
+
+    .heading:hover .co {
+        transform: rotate(0deg) translate(0rem, 0rem);
+        transition:.2s;
+        text-decoration: wavy;
+        text-decoration-line:underline;
     }
     
     
